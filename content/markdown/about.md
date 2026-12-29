@@ -1,10 +1,11 @@
-﻿I'm broadly interested in the modeling and control of complex systems.
+﻿I'm broadly interested in the modeling and control of complex systems, in all fields of science.
 
-In high-energy physics (HEP), this refers to particle detectors like ATLAS and CMS. I'm currently a [WATCHEP](https://watchep.org) Fellow, for which I'm working on two computational HEP projects. 
+In high-energy physics (HEP), this means particle detectors like ATLAS and CMS. I'm currently supported by two computational HEP fellowships ([WATCHEP](https://watchep.org) and [MCgen](https://mcgenednet.github.io)), for several projects.
 
-The first is the development of TorchDelphes: a PyTorch-based, differentiable version of the Delphes simulation software. This was recently released as part of [Parnassus](https://arxiv.org/abs/2606.26089), an all-in-one toolkit for simulating high-energy collision events via generative ML models, or parametric ones like TorchDelphes. TorchDelphes enables autodifferentiable optimization (e.g. stochastic gradient descent) of simulation parameters for enhanced sensitivity in phenomenology studies. We are currently working on the first such training run.  
+The first is [DiffDelphes](https://arxiv.org/abs/2608.22873): a PyTorch-based, differentiable implementation of the Delphes HEP-detector simulation. DiffDelphes enables autodifferentiable optimization (e.g. stochastic gradient descent) of simulation parameters for improved fidelity and sensitivity in phenomenology studies. Having trained DiffDelphes on "full" (GEANT4-based) simulations of the CMS detector, we're now developing an agentic pipeline to programmatically build and test updates to the Delphes parametrization in order to address modeling gaps.
 
-The other project is the development of a generative unfolding algorithm to invert detector effects in HEP data. This algorithm uses iterative likelihood-based unfolding in order to converge to the maximum-likelihood estimate, like Iterative Bayesian Unfolding and OmniFold. Moreover, it utilizes a generative model to directly produce an augmented dataset that automatically produces the true (unfolded) distributions, rather than a set of weights to histogram the uncorrected/distorted dataset.
+DiffDelphes was originally released as part of [Parnassus](https://arxiv.org/abs/2606.26089), an all-in-one toolkit for simulating high-energy collision events via parametric or generative ML models. I've recently given an [invited talk at CHEP2026](https://indico.cern.ch/event/1471803/contributions/6967992/) on our efforts to adapt the Parnassus generative model for the ATLAS detector.
+
 
 I also design FPGA algorithms for the ATLAS detector at CERN, mainly for the low-latency readout of data from the Pixel subdetector, which is responsible for charged-particle tracking. In the past, I published a [feasibility study](https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2022.828666/full) on the use of FPGA-deployed graph neural networks for online, sub-microsecond particle tracking during collision events.
 
