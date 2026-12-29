@@ -1,6 +1,6 @@
 ﻿I'm broadly interested in the modeling and control of complex systems.
 
-In high-energy physics (HEP), this mainly refers to particle detectors like ATLAS and CMS. I'm currently a [WATCHEP](https://watchep.org) Fellow, for which I'm working on two computational HEP projects. 
+In high-energy physics (HEP), this refers to particle detectors like ATLAS and CMS. I'm currently a [WATCHEP](https://watchep.org) Fellow, for which I'm working on two computational HEP projects. 
 
 The first is the development of TorchDelphes: a PyTorch-based, differentiable version of the Delphes simulation software. This was recently released as part of [Parnassus](https://arxiv.org/abs/2606.26089), an all-in-one toolkit for simulating high-energy collision events via generative ML models, or parametric ones like TorchDelphes. TorchDelphes enables autodifferentiable optimization (e.g. stochastic gradient descent) of simulation parameters for enhanced sensitivity in phenomenology studies. We are currently working on the first such training run.  
 
